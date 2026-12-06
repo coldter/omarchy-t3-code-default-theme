@@ -1,0 +1,149 @@
+# T3 Code Default shell surfaces and controls.
+# Tuned to pingdotgg/t3code's dark component language:
+# raised #111111 overlays, 1px hairline framing, cobalt #346bf1 focus rings,
+# and vibrant sky-cobalt #51a2ff active switches and selected controls.
+
+[bar]
+background       = "#0a0a0a"
+background-alpha = 1.0
+text             = "#f5f5f5"
+active           = "#fb414a"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "#346bf1"
+active-border-foreground = "#f5f5f5"
+
+[controls]
+# Idle controls (inputs, OFF switches, bordered buttons): subtle 4% lift and hairline border.
+normal-color        = "#f5f5f5"
+normal-fill-alpha   = 0.04
+normal-border       = "#f5f5f5"
+normal-border-width = 1
+normal-border-alpha = 0.14
+
+# Hover and panel keyboard cursor (matches T3 Code --sidebar-row-hover 8%).
+hover-cursor-color        = "#f5f5f5"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#f5f5f5"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.24
+
+# Keyboard activeFocus (matches T3 Code --ring #346bf1).
+focus-color        = "#346bf1"
+focus-fill-alpha   = 0.10
+focus-border       = "#346bf1"
+focus-border-width = 1
+focus-border-alpha = 0.90
+
+# Selected state & ON toggle switches (sky-cobalt #51a2ff knob/label + cobalt #346bf1 border).
+selected-color        = "#51a2ff"
+selected-fill-alpha   = 0.24
+selected-border       = "#346bf1"
+selected-border-width = 1
+selected-border-alpha = 0.65
+
+# Momentary press & text input selection highlight.
+pressed-fill-alpha   = 0.20
+selection-color      = "#346bf1"
+selection-fill-alpha = 0.35
+
+[spacing]
+scale           = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#111111"
+background-alpha = 0.96
+text             = "#f5f5f5"
+border           = "#262626"
+border-alpha     = 1.0
+border-width     = 1
+
+[tooltip]
+background       = "#141414"
+background-alpha = 0.97
+text             = "#f5f5f5"
+border           = "#262626"
+border-alpha     = 1.0
+border-width     = 1
+
+[notifications]
+background       = "#111111"
+background-alpha = 0.96
+text             = "#f5f5f5"
+border           = "#346bf1"
+border-alpha     = 0.85
+border-width     = 1
+countdown        = "#346bf1"
+
+[launcher]
+background                = "#111111"
+background-alpha          = 0.94
+text                      = "#f5f5f5"
+border                    = "#262626"
+border-alpha              = 1.0
+border-width              = 1
+scrim                     = "#000000"
+scrim-alpha               = 0.64
+selected-background       = "#f5f5f5"
+selected-background-alpha = 0.08
+selected-text             = "#51a2ff"
+selected-border           = "#346bf1"
+selected-border-alpha     = 0.45
+selected-border-width     = 1
+
+[menu]
+background                = "#111111"
+background-alpha          = 0.96
+text                      = "#f5f5f5"
+border                    = "#262626"
+border-alpha              = 1.0
+border-width              = 1
+scrim                     = "#000000"
+scrim-alpha               = 0.64
+selected-background       = "#f5f5f5"
+selected-background-alpha = 0.08
+selected-text             = "#51a2ff"
+selected-border           = "#346bf1"
+selected-border-alpha     = 0.45
+selected-border-width     = 1
+
+[polkit]
+background       = "#111111"
+background-alpha = 0.98
+text             = "#f5f5f5"
+text-error       = "#ff6467"
+border           = "#346bf1"
+border-error     = "#fb414a"
+border-alpha     = 0.90
+border-width     = 1
+scrim            = "#000000"
+scrim-alpha      = 0.64
+accent           = "#346bf1"
+
+[lock]
+background       = "#111111"
+background-alpha = 0.85
+text             = "#f5f5f5"
+placeholder      = "#818181"
+text-error       = "#ff6467"
+border           = "#262626"
+border-active    = "#346bf1"
+border-error     = "#fb414a"
+border-alpha     = 1.0
+border-width     = 1
+selection        = "#346bf1"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#f5f5f5"
+selected-border         = "#346bf1"
+selected-border-alpha   = 1.0
+unselected-border       = "#f5f5f5"
+unselected-border-alpha = 0.20
