@@ -51,7 +51,7 @@ selection-color      = "#346bf1"
 selection-fill-alpha = 0.35
 
 [spacing]
-scale           = 1.0
+scale           = 0.9
 scale-with-font = true
 
 [font]
